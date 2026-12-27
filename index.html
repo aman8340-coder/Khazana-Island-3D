@@ -1,23 +1,7 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>Khazana Island • Diu</title>
-<link rel="stylesheet" href="style.css"><body>
-<canvas id="view"></canvas>
-<div id="home">
-<header><div><svg width="37" height="37" viewBox="-20 -20 40 40" fill="none" stroke="currentColor"><circle r="14" stroke-width="2"/><path d="M0-19L5-5 19 0 5 5 0 19 -5 5 -19 0 -5-5Z" fill="currentColor"/><circle r="3" fill="#10222d"/></svg>DIU <span>/</span> INDIA</div><a href="classic/">2D MODE ↗</a></header>
-<section>
-<div class="over"><em></em> SOLO &nbsp; / &nbsp; BATTLE ROYALE</div>
-<h1>KHAZANA<br><i>ISLAND</i></h1>
-<p id="info">Hunt down three keys, raid the fort and escape by boat. Or be the last one standing.</p>
-<div id="selector"><button id="prev" aria-label="Previous operator">‹</button><div><strong id="name">AGNI</strong><small id="role">RIDGE ASSAULT</small></div><button id="next" aria-label="Next operator">›</button></div>
-<button id="start">DEPLOY <span>➜</span></button>
-</section>
-<div id="rotate">↔ &nbsp; Drag to rotate</div>
-</div>
-<div id="play" hidden>
-<div id="top"><b id="alive">20 ALIVE</b>　<span id="time">10:00</span>　<i id="score">0/3 KEYS</i></div>
-<div id="cross">+</div><canvas id="map" width="250" height="250"></canvas><div id="mission"></div>
-<div id="vitals"><b id="hp"></b><div><div id="bar"></div></div><span id="ammo"></span></div>
-<div id="pad"><div></div></div><div id="buttons">
-<button id="aim">AIM</button><button id="duck">DUCK</button><button id="jump">JUMP</button><button id="shoot">FIRE</button></div>
-<button id="quit" aria-label="Back to lobby">×</button>
-<div id="hint">WASD move　·　Drag to look　·　Space fire　·　Q aim　·　C crouch　·　J jump</div></div>
-<script defer src="main.js"></script></body></html>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>Khazana Island • Diu</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#072e39;color:#fff7d7;font-family:system-ui;overflow:hidden;touch-action:none}canvas{display:block;position:fixed;inset:0}section{position:absolute;inset:0;background:linear-gradient(90deg,#032735f5,#04262d90 40%,transparent 74%);display:flex;justify-content:center;flex-direction:column;align-items:flex-start;padding:7vw}b{font-size:13px;letter-spacing:4px;color:#feda79}h1{font:bold clamp(58px,8.7vw,145px)/.85 Georgia;margin:25px 0 12px;letter-spacing:-.055em;text-shadow:0 5px #093740}i{color:#ffca62}p{max-width:370px;line-height:1.55;font-weight:500;text-shadow:0 1px 3px #002c32}button{font:bold 17px system-ui;cursor:pointer;background:#ffca62;border:none;border-radius:9px;padding:17px 32px;color:#14363a;box-shadow:0 4px #b36d32}small{margin-top:22px;color:#d2ece0}#hud{position:fixed;top:10px;left:50%;transform:translateX(-50%);padding:10px 14px;background:#052631df;border-radius:12px;text-align:center;white-space:nowrap;font-size:clamp(11px,2vw,16px);font-weight:bold;pointer-events:none}#tip{position:fixed;bottom:15px;left:0;width:100%;text-align:center;text-shadow:1px 1px 4px black;pointer-events:none;font-size:14px;font-weight:600}[hidden]{display:none}
+@media(max-width:650px){section{background:linear-gradient(0deg,#032735 4%,#032735cc 41%,transparent 81%);justify-content:flex-end;padding-bottom:7vh}h1{margin:13px 0 0}p{font-size:14px}small{font-size:11px}}
+</style>
+<canvas></canvas><section><b>DIU • WEST COAST</b><h1>Khazana<br><i>Island</i></h1><p>Race 19 rivals for three golden keys. Unlock the fort and reach the boat, or be the last one standing.</p><button>Play now　→</button><small>Top-down edition　 /　 Drag or use WASD　 /　 Auto-fire</small></section><div hidden id="hud"></div><div hidden id="tip"></div>
+<script src="game.js"></script></html>
