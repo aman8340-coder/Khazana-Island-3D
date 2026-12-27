@@ -1,0 +1,12 @@
+{
+  "name": "khazana-island",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A third-person island treasure hunt with 19 AI rivals, made with Three.js.",
+  "scripts": {
+    "build": "esbuild src/app.mjs --bundle --minify --outfile=docs/main.js",
+    "start": "esbuild src/app.mjs --bundle --outfile=docs/main.js --servedir=docs --serve=127.0.0.1:8080"
+  },
+  "dependencies": { "three": "0.160.1" },
+  "devDependencies": { "esbuild": "0.25.0" }
+}

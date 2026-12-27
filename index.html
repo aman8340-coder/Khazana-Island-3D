@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>Khazana Island • Diu</title>
+<link rel="stylesheet" href="style.css"><body>
+<canvas id="view"></canvas>
+<div id="home">
+<header><div><svg width="37" height="37" viewBox="-20 -20 40 40" fill="none" stroke="currentColor"><circle r="14" stroke-width="2"/><path d="M0-19L5-5 19 0 5 5 0 19 -5 5 -19 0 -5-5Z" fill="currentColor"/><circle r="3" fill="#10222d"/></svg>DIU <span>/</span> INDIA</div><a href="classic/">2D MODE ↗</a></header>
+<section>
+<div class="over"><em></em> SOLO &nbsp; / &nbsp; BATTLE ROYALE</div>
+<h1>KHAZANA<br><i>ISLAND</i></h1>
+<p id="info">Hunt down three keys, raid the fort and escape by boat. Or be the last one standing.</p>
+<div id="selector"><button id="prev" aria-label="Previous operator">‹</button><div><strong id="name">AGNI</strong><small id="role">RIDGE ASSAULT</small></div><button id="next" aria-label="Next operator">›</button></div>
+<button id="start">DEPLOY <span>➜</span></button>
+</section>
+<div id="rotate">↔ &nbsp; Drag to rotate</div>
+</div>
+<div id="play" hidden>
+<div id="top"><b id="alive">20 ALIVE</b>　<span id="time">10:00</span>　<i id="score">0/3 KEYS</i></div>
+<div id="cross">+</div><canvas id="map" width="250" height="250"></canvas><div id="mission"></div>
+<div id="vitals"><b id="hp"></b><div><div id="bar"></div></div><span id="ammo"></span></div>
+<div id="pad"><div></div></div><div id="buttons">
+<button id="aim">AIM</button><button id="duck">DUCK</button><button id="jump">JUMP</button><button id="shoot">FIRE</button></div>
+<button id="quit" aria-label="Back to lobby">×</button>
+<div id="hint">WASD move　·　Drag to look　·　Space fire　·　Q aim　·　C crouch　·　J jump</div></div>
+<script defer src="main.js"></script></body></html>
